@@ -1,7 +1,7 @@
 ---
 languages:
-- csharp
-- aspx-csharp
+- C#
+- aspx-C#
 page_type: sample
 description: "This is a sample application that you can use to follow along with the Run a RESTful API with CORS in Azure App Service tutorial."
 products:
